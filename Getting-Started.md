@@ -40,3 +40,4 @@ Also, you can click on the Button that says "Static" and pick one of the provide
 
 Tipp: use `/statshops parse-chest <shop> [<page>]` to convert any container (Chest, Double Chest, Shulkerbox, Furnace, Dispenser) from your world into a shop.
 It will add all items from the container to the shop. If the container is a Duspenser for example, slot 8 will be in row 3. The shop GUI will still be a chest based GUI so 9 possible items of the dispenser will be represented in the first line (9 slots) of the shops GUI.
+Parsing shops with e.g. a dispenser GUI might come in future updates.
