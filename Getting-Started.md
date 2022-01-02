@@ -15,5 +15,14 @@ Lets say you want a Christmas discount for some of your shop items. Therefore, y
 
 Every Shop has a list of shop entries, that will be rendered in the GUI once the shop will be opened. This includes simple static entries that do nothing at all, the "Previous Page" and "Next Page" buttons and trade items.
 To edit entries, open the shop menu and click on "Edit Shop Entries". A Menu similar to your shop will open with additional buttons in the highest row of your player inventory.
-To navigate pages you have to use the buttons in the lower row
-
+To navigate pages and change the page title you have to use the buttons in the bottom row. In the center of the bottom row is a "Freeze" button. Once is is toggled green, you can move items from your inventory into the shop and sort them the way you want. If you are happy with the result, click Freeze again and all the items are converted into shop entries.
+Now you can click each item to open its "Shop Entry Editor" and modify some entry specific values (Permission for each entry, Tags, ...).
+Also, you can click on the Button that says "Static" and pick one of the provided Entry Modules. Each module will perform its action when the customer interacts.
+**Static**: does nothing
+**Previous Page**: turns x pages up. Once selected, you can provide the amount.
+**Next Page**: turns x pages down. Once selected, you can provide the amount.
+**Exact Page**: opens an exact shop page.
+**Close Shop**: closes the shop GUI.
+**Open Shop**: opens another shop GUI. -> You can make a main menu shop and link all subcategories.
+**Trade Item**: trades an item -> might be used the most
+**Trade ...**: one Trade Module for each Article Type (Item, Command, Console Command and all article types provided by other plugins)
