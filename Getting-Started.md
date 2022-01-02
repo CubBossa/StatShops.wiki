@@ -20,8 +20,11 @@ Now you can click each item to open its "Shop Entry Editor" and modify some entr
 Also, you can click on the Button that says "Static" and pick one of the provided Entry Modules. Each module will perform its action when the customer interacts.
 
 **Static**: does nothing
+
 **Previous Page**: turns x pages up. Once selected, you can provide the amount.
+
 **Next Page**: turns x pages down. Once selected, you can provide the amount.
+
 **Exact Page**: opens an exact shop page.
 **Close Shop**: closes the shop GUI.
 **Open Shop**: opens another shop GUI. -> You can make a main menu shop and link all subcategories.
