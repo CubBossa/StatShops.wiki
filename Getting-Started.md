@@ -1,10 +1,11 @@
 StatShops may be a bit confusing to new administrators. Therefore this page will help you to understand the main principles and how to manage your shops, discounts and limits.
 
 # Shops
-Of course, this plugins purpose is to create multiple shops and allow users to use them. It is important to understand that a shop is not a Villager with a custom GUI that opens when right clicking it. The shops you create are only the GUI. You can open them via command (`/shops open <flatname>`) or bind them to a Citizens NPC as a trait to open it with a right click.
-To create a shop you can run `/shops editor` and select the "Shops" icon. On the bottom right you can find a button to create a new Shop. If there is only one shop type provided (chest inventory based shop as default) you will be asked for a name in the minimessage format directly. Otherwise you first have to pick a shop type (there might be villager gui based shops in future updates).
-Now your shop is successfully created. Click it in the shops list menu and the editor will open a new menu with settings for your shop. Here you can provide permissions, a display icon, change the name and open the shop entry editor where you can setup the items that players are supposed to trade.
-![Shops Editor](images/shops_editor.png)
+Of course, this plugins purpose is to create multiple shops and allow users to interact with them. It is important to understand that a shop is not a Villager with a custom GUI that opens when right clicking it. The shops you create are only the GUI. You can open them via command (`/shops open <flatname>`) or bind them to a Citizens NPC as a trait to open it with a right click.
+To create a shop you can run `/shops editor` and select the "Shops" icon. On the bottom right you can find a button to create a new Shop. If there is only one shop type provided (chest inventory based shop as default) you will be asked for a name in the [Kyori MiniMessage](https://docs.adventure.kyori.net/minimessage#the-components) format directly. Otherwise you first have to pick a shop type (there might be villager gui based shops in future updates).
+Now your shop is successfully created. Click on its icon in the shops list menu and the editor will open a new menu with settings for your shop. Here you can provide permissions, a display icon, change the name and open the shop entry editor where you can setup the items that players are supposed to trade.
+
+[[/images/shops_editor.png \| height=400px]]
 
 # Tags (Apply Limits and Discounts)
 You might have seen already that discounts and limits are separate objects just like shops. Discounts will lower the buy price and raise the sell price for all items they are applied to. Limits restrict trading with a certain value until their cooldown has expired for all items they are applied to.
@@ -28,3 +29,5 @@ Also, you can click on the Button that says "Static" and pick one of the provide
 - **Open Shop**: opens another shop GUI. -> You can make a main menu shop and link all subcategories.
 - **Trade Item**: trades an item -> might be used the most
 - **Trade ...**: one Trade Module for each Article Type (Item, Command, Console Command and all article types provided by other plugins)
+
+[[/images/entry_editor.png \| height=400px]]
