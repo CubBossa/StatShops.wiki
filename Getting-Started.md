@@ -20,23 +20,24 @@ Lets say you want a Christmas discount for some of your shop items. Therefore, y
 
 # Setup Shop Entries (Shop Items)
 
-Every Shop has a list of shop entries, that will be rendered in the GUI once the shop will be opened. This includes simple static entries that do nothing at all, the "Previous Page" and "Next Page" buttons and trade items.
-To edit entries, open the shop menu and click on "Edit Shop Entries". A Menu similar to your shop will open with additional buttons in the highest row of your player inventory.
+Every Shop has a list of shop entries, that will be rendered in the GUI once the shop will be opened. This includes simple static entries that do nothing at all (black glass panes in image), the "Previous Page" and "Next Page" buttons (player heads in image) and trade items (emerald in image).
+To edit entries, open the shop menu and click on "Setup Shop Entries". A Menu similar to your shop will open with additional buttons in the highest row of your player inventory.
 
 [[/images/entry_editor.png \| height=400px]]
 
-To navigate pages and change the page title you have to use the buttons in the bottom row. In the center of the bottom row is a "Freeze" button. Once is is toggled green, you can move items from your inventory into the shop and sort them the way you want. If you are happy with the result, click Freeze again and all the items are converted into shop entries.
+To navigate pages and change the page title you have to use the buttons in the bottom row. In the center of the bottom row is a "Freeze" button (gray/green dye). Once is is toggled green, you can move items from your inventory into the shop and sort them in the way you like. If you are happy with the result, click Freeze again and all the items are converted into shop entries.
 Now you can click each item to open its "Shop Entry Editor" and modify some entry specific values (Permission for each entry, Tags, ...).
-Also, you can click on the Button that says "Static" and pick one of the provided Entry Modules. Each module will perform its action when the customer interacts.
+Also, you can click on the Button that says "Static" that is set by default and pick one of the provided Entry Modules. Each module will perform its action when the customer interacts:
 
 - **Static**: does nothing
 - **Previous Page**: turns x pages up. Once selected, you can provide the amount.
-- **Next Page**: turns x pages down. Once selected, you can provide the amount.
+- **Next Page**: turns x pages down.
 - **Exact Page**: opens an exact shop page.
 - **Close Shop**: closes the shop GUI.
 - **Open Shop**: opens another shop GUI. -> You can make a main menu shop and link all subcategories.
 - **Trade Item**: trades an item -> might be used the most
 - **Trade ...**: one Trade Module for each Article Type (Item, Command, Console Command and all article types provided by other plugins)
+. **Other**: provided by other plugins
 
 Tipp: use `/statshops parse-chest <shop> [<page>]` to convert any container (Chest, Double Chest, Shulkerbox, Furnace, Dispenser) from your world into a shop.
 It will add all items from the container to the shop. If the container is a Duspenser for example, slot 8 will be in row 3. The shop GUI will still be a chest based GUI so 9 possible items of the dispenser will be represented in the first line (9 slots) of the shops GUI.
