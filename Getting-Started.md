@@ -18,6 +18,7 @@ To edit entries, open the shop menu and click on "Edit Shop Entries". A Menu sim
 To navigate pages and change the page title you have to use the buttons in the bottom row. In the center of the bottom row is a "Freeze" button. Once is is toggled green, you can move items from your inventory into the shop and sort them the way you want. If you are happy with the result, click Freeze again and all the items are converted into shop entries.
 Now you can click each item to open its "Shop Entry Editor" and modify some entry specific values (Permission for each entry, Tags, ...).
 Also, you can click on the Button that says "Static" and pick one of the provided Entry Modules. Each module will perform its action when the customer interacts.
+
 **Static**: does nothing
 **Previous Page**: turns x pages up. Once selected, you can provide the amount.
 **Next Page**: turns x pages down. Once selected, you can provide the amount.
