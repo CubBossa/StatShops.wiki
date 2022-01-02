@@ -1,5 +1,10 @@
 StatShops may be a bit confusing to new administrators. Therefore this page will help you to understand the main principles and how to manage your shops, discounts and limits.
 
+If you haven't installed StatShops yet, check out this site first: (Install StatShops)[]
+
+First of all: `/statshops` or likewise `/statshops editor` will be your command of commands to manage statshops.
+The command will open an editor that helps you to setup every shop, shop entry, discount or limit.
+
 # Shops
 Of course, this plugins purpose is to create multiple shops and allow users to interact with them. It is important to understand that a shop is not a Villager with a custom GUI that opens when right clicking it. The shops you create are only the GUI. You can open them via command (`/shops open <flatname>`) or bind them to a Citizens NPC as a trait to open it with a right click.
 To create a shop you can run `/shops editor` and select the "Shops" icon. On the bottom right you can find a button to create a new Shop. If there is only one shop type provided (chest inventory based shop as default) you will be asked for a name in the [Kyori MiniMessage](https://docs.adventure.kyori.net/minimessage#the-components) format directly. Otherwise you first have to pick a shop type (there might be villager gui based shops in future updates).
@@ -32,3 +37,6 @@ Also, you can click on the Button that says "Static" and pick one of the provide
 - **Open Shop**: opens another shop GUI. -> You can make a main menu shop and link all subcategories.
 - **Trade Item**: trades an item -> might be used the most
 - **Trade ...**: one Trade Module for each Article Type (Item, Command, Console Command and all article types provided by other plugins)
+
+Tipp: use `/statshops parse-chest <shop> [<page>]` to convert any container (Chest, Double Chest, Shulkerbox, Furnace, Dispenser) from your world into a shop.
+It will add all items from the container to the shop. If the container is a Duspenser for example, slot 8 will be in row 3. The shop GUI will still be a chest based GUI so 9 possible items of the dispenser will be represented in the first line (9 slots) of the shops GUI.
