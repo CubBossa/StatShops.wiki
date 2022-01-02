@@ -23,7 +23,7 @@ Lets say you want a Christmas discount for some of your shop items. Therefore, y
 Every Shop has a list of shop entries, that will be rendered in the GUI once the shop will be opened. This includes simple static entries that do nothing at all (black glass panes in image), the "Previous Page" and "Next Page" buttons (player heads in image) and trade items (emerald in image).
 To edit entries, open the shop menu and click on "Setup Shop Entries". A Menu similar to your shop will open with additional buttons in the highest row of your player inventory.
 
-[[/images/entry_editor.png \| height=400px]]
+[[/images/entry_editor.png \| height=364px]]
 
 To navigate pages and change the page title you have to use the buttons in the bottom row. In the center of the bottom row is a "Freeze" button (gray/green dye). Once is is toggled green, you can move items from your inventory into the shop and sort them in the way you like. If you are happy with the result, click Freeze again and all the items are converted into shop entries.
 Now you can click each item to open its "Shop Entry Editor" and modify some entry specific values (Permission for each entry, Tags, ...).
