@@ -29,3 +29,5 @@ Also, you can click on the Button that says "Static" and pick one of the provide
 - **Open Shop**: opens another shop GUI. -> You can make a main menu shop and link all subcategories.
 - **Trade Item**: trades an item -> might be used the most
 - **Trade ...**: one Trade Module for each Article Type (Item, Command, Console Command and all article types provided by other plugins)
+
+[[/images/entry_editor.png \| height=400px]]
