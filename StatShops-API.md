@@ -22,14 +22,16 @@ StatShopsExtension provides a method that you can override:
 
 # Register Currencies
 If you want to register a currency like gems to StatShops, you first need to create a StatShops Currency. Don't forget to also register the Article and Costs submodules!
-I will provide more information once i am certain that i don't want to change things on currencies anymore :D
 ```java
         @Override
 	public void registerCurrencies(CurrencyHandler currencyHandler) {
 		super.registerCurrencies(currencyHandler);
 
 		CURRENCY_VAULT = new Currency<>(
-				"money", StatShops.getInstance().getShopsConfig().getCurrencyVaultFormattingDiscounted(), (integer, unused) -> Component.text(integer == 1 ? economy.currencyNameSingular() : economy.currencyNamePlural()), StatShops.getInstance().getShopsConfig().getCurrencyVaultFormatting()
+				"money",
+				StatShops.getInstance().getShopsConfig().getCurrencyVaultFormatting(),
+				StatShops.getInstance().getShopsConfig().getCurrencyVaultFormattingDiscounted(),
+				(integer, unused) -> Component.text(integer == 1 ? economy.currencyNameSingular() : economy.currencyNamePlural())
 		) {
 			@Override
 			public double applyDiscount(double amount, double discount) {
@@ -54,3 +56,5 @@ I will provide more information once i am certain that i don't want to change th
 		currencyHandler.registerCurrency(CURRENCY_VAULT);
 	}
 ```
+The last constructor parameter converts the amount into the singular or plural Component of your currency.
+In case of an ItemStack as object it might also convert the ItemStack into a translatable Component.
