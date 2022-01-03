@@ -22,6 +22,9 @@ StatShopsExtension provides a method that you can override:
 
 # Register Currencies
 If you want to register a currency like gems to StatShops, you first need to create a StatShops Currency. Don't forget to also register the Article and Costs submodules!
+Currencies define the way a transaction is to be handled. For example, there is an ItemStack currency that describes the giving and taking of items.
+If your currency is not object-bound but virtual (e.g. Vault), you don't need a type parameter. Otherwise, the type parameter is the treated object type. If you want to introduce a currency where a customer has to pay with mobs leashed to his hand, the type parameter would be "Entity" and the getAmount() method would count the leashed mobs. If one wants to pay with items of a certain material, independent of its other attributes, the type parameter would be "Material" and getAmount() would only count the amount of items in the players inventory of the given type.
+
 ```java
         @Override
 	public void registerCurrencies(CurrencyHandler currencyHandler) {
