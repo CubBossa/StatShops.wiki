@@ -2,7 +2,7 @@ The installation of StatShops is quite straight forward. Stop your server, put t
 A directory with all required files will be generated.
 
 I recommend reading the config.yml before starting to use the plugin - you might want to choose a different database type and there is no data conversion from one database to another yet.
-If you changed things like the database settings it is required to restart the server. `/statshops reload config` will not work for all config options. Do not use `/reload` to reload StatShops. Things might break and unexpected errors occur.
+If you changed things like the database settings it is required to restart the server. `/statshops reload config` will not work for all config options. Do not use `/reload` to reload your server and likewise StatShops. Things might break and unexpected errors might occur.
 
 You can also install the StatShops resourcepack for better Admin GUIs. A download is available here: TODO
 
