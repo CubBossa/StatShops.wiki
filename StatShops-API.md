@@ -22,6 +22,7 @@ StatShopsExtension provides a method that you can override:
 
 # Register Currencies
 If you want to register a currency like gems to StatShops, you first need to create a StatShops Currency. Don't forget to also register the Article and Costs submodules!
+I will provide more information once i am certain that i don't want to change things on currencies anymore :D
 ```java
         @Override
 	public void registerCurrencies(CurrencyHandler currencyHandler) {
